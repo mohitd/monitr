@@ -1,0 +1,4 @@
+build/libmonitor_cpu.so
+build/libmonitor_ram.so
+build/libmonitor_cpu_temp.so
+build/libmonitor_uptime.so

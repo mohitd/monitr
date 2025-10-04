@@ -1,0 +1,33 @@
+# Monitr
+
+A simple, extensible, modular Linux system monitor built in conjunction with the blog post on [Writing Extensible and Modular Frameworks in C++"](https://mohitd.github.io/cpp-extensible-frameworks.html).
+
+# Building
+
+Use Cmake:
+
+```bash
+mkdir build && cd build
+cmake ..
+make
+```
+
+# Example Frameworks
+
+- `main0.cpp`: Base/prototype implementation
+- `main1.cpp`: Runtime polymorphic interface
+- `main2.cpp`: Registry pattern
+- `main3.cpp`: Plugin architecture
+- `main.cpp`: Compile-time polymorphism
+
+# Dynamic Plugin Loading
+
+The monitors.txt file contains a list of monitors with each line being a path to a monitor library.
+
+```
+build/libmonitor_cpu.so
+build/libmonitor_ram.so
+build/libmonitor_cpu_temp.so
+build/libmonitor_uptime.so
+```
+
